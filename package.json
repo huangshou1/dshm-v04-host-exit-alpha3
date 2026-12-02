@@ -1,0 +1,24 @@
+{
+  "name": "dshm-v04-host-exit-alpha3",
+  "version": "1.0.0",
+  "private": false,
+  "description": "CONTROLLED FAULT INJECTION TEST ONLY: dshm-v04-host-exit-alpha3",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.3-alpha.3 <0.2.4"
+  }
+}
