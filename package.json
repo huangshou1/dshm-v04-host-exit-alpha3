@@ -1,6 +1,6 @@
 {
   "name": "dshm-v04-host-exit-alpha3",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": false,
   "description": "CONTROLLED FAULT INJECTION TEST ONLY: dshm-v04-host-exit-alpha3",
   "type": "module",
@@ -19,6 +19,5 @@
     }
   },
   "engines": {
-    "dsh": ">=0.2.3-alpha.3 <0.2.4"
-  }
-}
+    "dsh": ">=0.3.0-rc.2 <0.4.0"
+  }\}
